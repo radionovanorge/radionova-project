@@ -77,7 +77,7 @@
     <div class="max-w-[910px] mx-auto px-4 mb-2">
       {% for block in page.body %}
       {% if block.block_type == "main_image" %}
-      {% image block.value fill-1200x600 class="rounded shadow-md w-full object-cover" %}
+      {% image block.value max-1200x1200 class="rounded shadow-md w-full h-auto" %}
       {% endif %}
       {% endfor %}
       {% if page.imageDecription %}

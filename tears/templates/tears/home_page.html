@@ -69,8 +69,7 @@
         <div class="relative">
           {% for block in post.body %}
           {% if block.block_type == 'main_image' %}
-          {% image block.value fill-1200x500 as img %}
-          <img src="{{ img.url }}" alt="{{ post.title }}" class="w-full h-80 object-cover">
+          {% image block.value fill-1200x675 alt=post.title class="block w-full h-auto" %}
           {% endif %}
           {% endfor %}
         <!--  {% if post.typeArticle == "intervju" or post.typeArticle == "anmeldelse" %}-->
@@ -119,8 +118,7 @@
         <div class="relative">
           {% for block in post.body %}
           {% if block.block_type == 'main_image' %}
-          {% image block.value fill-600x400 as img %}
-          <img src="{{ img.url }}" alt="{{ post.title }}" class="w-full h-80 object-cover">
+          {% image block.value fill-600x400 alt=post.title class="block w-full h-auto" %}
           {% endif %}
           {% endfor %}
             <!--  {% if post.typeArticle == "intervju" or post.typeArticle == "anmeldelse" %}-->
@@ -144,8 +142,7 @@
         <div class="relative">
           {% for block in post.body %}
           {% if block.block_type == 'main_image' %}
-          {% image block.value fill-600x400 as img %}
-          <img src="{{ img.url }}" alt="{{ post.title }}" class="w-full h-64 object-cover">
+          {% image block.value fill-600x400 alt=post.title class="block w-full h-auto" %}
           {% endif %}
           {% endfor %}
             <!--  {% if post.typeArticle == "intervju" or post.typeArticle == "anmeldelse" %}-->
@@ -180,9 +177,7 @@
   <div class="relative max-lg:w-full lg:w-1/2">
     {% for block in post.body %}
       {% if block.block_type == 'main_image' %}
-        {% image block.value fill-300x200 as img %}
-        <img src="{{ img.url }}" alt="{{ post.title }}"
-             class="w-full max-lg:h-48 lg:h-full object-cover">
+        {% image block.value fill-300x200 alt=post.title class="block w-full h-auto" %}
       {% endif %}
     {% endfor %}
 
@@ -208,9 +203,7 @@
   <div class="relative max-lg:w-full lg:w-1/2">
     {% for block in post.body %}
       {% if block.block_type == 'main_image' %}
-        {% image block.value fill-300x200 as img %}
-        <img src="{{ img.url }}" alt="{{ post.title }}"
-             class="w-full max-lg:h-48 lg:h-full object-cover">
+        {% image block.value fill-300x200 alt=post.title class="block w-full h-auto" %}
       {% endif %}
     {% endfor %}
 
@@ -238,8 +231,7 @@
         <div class="relative">
           {% for block in post.body %}
           {% if block.block_type == 'main_image' %}
-          {% image block.value fill-600x400 as img %}
-          <img src="{{ img.url }}" alt="{{ post.title }}" class="w-full h-64 object-cover">
+          {% image block.value fill-600x400 alt=post.title class="block w-full h-auto" %}
           {% endif %}
           {% endfor %}
           <!--  {% if post.typeArticle == "intervju" or post.typeArticle == "anmeldelse" %}-->
@@ -294,8 +286,7 @@
           <div>
             {% for block in item.content %}
               {% if block.block_type == "main_image" %}
-                {% image block.value fill-600x400 as img %}
-                <img src="{{ img.url }}" alt="{{ item.title }}" class="w-full h-60 object-cover" />
+                {% image block.value fill-600x400 alt=item.title class="block w-full h-auto" %}
               {% endif %}
             {% endfor %}
           </div>
@@ -344,8 +335,7 @@
           <div>
             {% for block in post.body %}
               {% if block.block_type == "main_image" %}
-                {% image block.value fill-600x400 as img %}
-                <img src="{{ img.url }}" alt="{{ post.title }}" class="w-full h-60 object-cover" />
+                {% image block.value fill-600x400 alt=post.title class="block w-full h-auto" %}
               {% endif %}
             {% endfor %}
           </div>
@@ -390,8 +380,7 @@
           <div>
             {% for block in post.body %}
               {% if block.block_type == "main_image" %}
-                {% image block.value fill-600x400 as img %}
-                <img src="{{ img.url }}" alt="{{ post.title }}" class="w-full h-60 object-cover" />
+                {% image block.value fill-600x400 alt=post.title class="block w-full h-auto" %}
               {% endif %}
             {% endfor %}
           </div>
